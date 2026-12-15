@@ -10,13 +10,13 @@ if (!is.na(config_file)) {
   source(config_file)
 } else {
   GITHUB_CONFIG <- list(
-    owner  = "byandell",
+    owner  = "chalab2022",
     repo   = "MafADiscovery",
     branch = "main",
-    pages_url = "https://byandell.github.io/MafADiscovery",
-    repo_url  = "https://github.com/byandell/MafADiscovery",
-    docs_url  = "https://byandell.github.io/MafADiscovery/docs",
-    blob_url  = "https://github.com/byandell/MafADiscovery/blob/main"
+    pages_url = "https://chalab2022.github.io/MafADiscovery",
+    repo_url  = "https://github.com/chalab2022/MafADiscovery",
+    docs_url  = "https://chalab2022.github.io/MafADiscovery/docs",
+    blob_url  = "https://github.com/chalab2022/MafADiscovery/blob/main"
   )
 }
 
