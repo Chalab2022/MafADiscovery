@@ -144,7 +144,7 @@ State is managed via `reactiveValues` in `v`:
   - An explicit **"✕ Deselect Current Peak"** button appears in the **Manhattan Controls** side panel immediately below the **Hide Legend** checkbox when a peak is active, providing intuitive deselection where peak selection originates and conditionally hiding the locus schematic and its controls.
 - **Genome-Wide Auto-Reset**: Selecting `"Genome-Wide"` in `zoom_mode` or clicking `↺ Reset` invokes a centralized `reset_to_default_state()` routine, clearing active peaks, SNPs, searched genes, user zooms, and returning all filters and options to their pristine default settings (preserving mobile legend defaults on mobile devices).
 - **Legend Visibility Controls & Mobile Optimization**: Discrete checkboxes (`hide_manhattan_legend`, `hide_schematic_legend`) dynamically suppress legends via Plotly `layout(showlegend = ...)` and ggplot `theme(legend.position = ...)`. On mobile devices (iPhone, touch/narrow viewports $\le 768$px), client-side detection automatically defaults both checkboxes to `TRUE` (hidden) upon launch to preserve full plot width on smaller screens.
-- **User Guide Navigation**: The `📖 Guide ↗` button connects directly to `https://byandell.github.io/MafADiscovery/docs/user_guide.html` (or `docs/user_guide.html` in local context), without in-app modal popups.
+- **User Guide Navigation**: The `📖 Guide ↗` button connects directly to `https://chalab2022.github.io/MafADiscovery/docs/user_guide.html` (or `docs/user_guide.html` in local context), without in-app modal popups.
 - **Documentation Hub**: Backed by `docs/index.html` compiled from [`guides/developer_guide.md`](guides/developer_guide.md). The documentation site header provides streamlined navigation buttons: **User Guide**, **Documentation Hub**, **About**, and **GitHub**.
 
 ### Plotly Manhattan Plot & Dual-Axis Scaling
@@ -228,7 +228,7 @@ The repository ownership, GitHub repository name, and deployment URLs are centra
 
 ```r
 GITHUB_CONFIG <- list(
-  owner  = "byandell",          # GitHub user or organization
+  owner  = "chalab2022",          # GitHub user or organization
   repo   = "MafADiscovery",     # Repository name
   branch = "main"               # Default production branch
 )
@@ -237,13 +237,13 @@ GITHUB_CONFIG <- list(
 ### Transferring Repository to a New Owner
 
 When transferring this repository to a new user or organization:
-1. Open [`config.R`](config.R) and change `owner = "byandell"` to the new GitHub user or organization name.
+1. Open [`config.R`](config.R) and change `owner = "chalab2022"` to the new GitHub user or organization name.
 2. Run `Rscript render_docs.R`:
    * Automatically invokes `sync_markdown_links()` to scan `README.md`, `DEVELOPER.md`, and all guides in `guides/`, updating absolute GitHub (`https://github.com/<owner>/...`) and GitHub Pages (`https://<owner>.github.io/...`) links so that links remain viable for users reading raw Markdown source files on GitHub.
    * Compiles and outputs fresh HTML pages in `docs/` with updated navbar links.
 3. The Shiny app in `SHINY_APP/app.R` reads `config.R` and dynamically computes URLs via client-side JavaScript (`resolveDocsUrl()`) at runtime, adapting to the live hosting environment without requiring hardcoded updates.
 
-For the general architectural pattern, dual-link strategy, and migration checklist, see the [Repository Transfer Guide](https://byandell.github.io/DocumentTools/prompts/move_repo.html).
+For the general architectural pattern, dual-link strategy, and migration checklist, see the [Document Tools: Move or Rename a GitHub Repo](https://byandell.github.io/DocumentTools/github/move/).
 
 ---
 
