@@ -8,13 +8,13 @@ Welcome to the `guides/` directory for the **MafA Discovery Integrated Genomic E
 
 | Guide | Target Audience | Description | Online HTML |
 | :--- | :--- | :--- | :--- |
-| [**`developer_guide.md`**](developer_guide.md) | Developers & Collaborators | Central index and documentation hub linking all architectural modules and GitHub source repositories. | [Documentation Hub](https://byandell.github.io/MafADiscovery/docs/index.html) |
-| [**`user_guide.md`**](user_guide.md) | End Users & Researchers | In-app modal user guide explaining Manhattan macro view, Locus micro schematic, coding variant impacts, and navigation modes. | [User Guide](https://byandell.github.io/MafADiscovery/docs/user_guide.html) |
-| [**`about.md`**](about.md) | All Users | Biological overview of MafA transcription factor dynamics, Vanderbilt/UW research consortium, and integrated data layers. | [About MafA Discovery](https://byandell.github.io/MafADiscovery/docs/about.html) |
-| [**`qtlanalysis.md`**](qtlanalysis.md) | Geneticists & Developers | Technical specification of the F2 glycemic QTL integration, additive sex LOD scan plots, and interactive overview table. | [QTL Analysis](https://byandell.github.io/MafADiscovery/docs/qtlanalysis.html) |
-| [**`redesign.md`**](redesign.md) | Developers & UI Engineers | Chronological implementation record of UI modernization, state reset lifecycle, contextual control placement, and mobile responsiveness. | [UI Redesign](https://byandell.github.io/MafADiscovery/docs/redesign.html) |
-| [**`publishapp.md`**](publishapp.md) | DevOps & Developers | Static WebAssembly (WASM) Shinylive export strategy, dependency elimination, and GitHub Actions continuous deployment. | [Publishing & Deployment](https://byandell.github.io/MafADiscovery/docs/publishapp.html) |
-| [**`shinyapp.md`**](shinyapp.md) | Developers & Archivists | Historical specifications and architectural lineage for legacy standalone prototype scripts (Version 1 & Version 2). | [Legacy Prototypes](https://byandell.github.io/MafADiscovery/docs/shinyapp.html) |
+| [**`developer_guide.md`**](developer_guide.md) | Developers & Collaborators | Central index and documentation hub linking all architectural modules and GitHub source repositories. | [Documentation Hub](https://chalab2022.github.io/MafADiscovery/docs/index.html) |
+| [**`user_guide.md`**](user_guide.md) | End Users & Researchers | In-app modal user guide explaining Manhattan macro view, Locus micro schematic, coding variant impacts, and navigation modes. | [User Guide](https://chalab2022.github.io/MafADiscovery/docs/user_guide.html) |
+| [**`about.md`**](about.md) | All Users | Biological overview of MafA transcription factor dynamics, Vanderbilt/UW research consortium, and integrated data layers. | [About MafA Discovery](https://chalab2022.github.io/MafADiscovery/docs/about.html) |
+| [**`qtlanalysis.md`**](qtlanalysis.md) | Geneticists & Developers | Technical specification of the F2 glycemic QTL integration, additive sex LOD scan plots, and interactive overview table. | [QTL Analysis](https://chalab2022.github.io/MafADiscovery/docs/qtlanalysis.html) |
+| [**`redesign.md`**](redesign.md) | Developers & UI Engineers | Chronological implementation record of UI modernization, state reset lifecycle, contextual control placement, and mobile responsiveness. | [UI Redesign](https://chalab2022.github.io/MafADiscovery/docs/redesign.html) |
+| [**`publishapp.md`**](publishapp.md) | DevOps & Developers | Static WebAssembly (WASM) Shinylive export strategy, dependency elimination, and GitHub Actions continuous deployment. | [Publishing & Deployment](https://chalab2022.github.io/MafADiscovery/docs/publishapp.html) |
+| [**`shinyapp.md`**](shinyapp.md) | Developers & Archivists | Historical specifications and architectural lineage for legacy standalone prototype scripts (Version 1 & Version 2). | [Legacy Prototypes](https://chalab2022.github.io/MafADiscovery/docs/shinyapp.html) |
 
 ---
 
@@ -48,4 +48,4 @@ All Markdown files in this directory are compiled into standalone, styled HTML p
 Rscript render_docs.R
 ```
 
-The resulting pages are placed into `docs/` and deployed to GitHub Pages via `.github/workflows/deploy-shinylive.yaml`, serving live documentation at [https://byandell.github.io/MafADiscovery/docs/](https://byandell.github.io/MafADiscovery/docs/).
+The resulting pages are placed into `docs/` and deployed to GitHub Pages via `.github/workflows/deploy-shinylive.yaml`, serving live documentation at [https://chalab2022.github.io/MafADiscovery/docs/](https://chalab2022.github.io/MafADiscovery/docs/).
