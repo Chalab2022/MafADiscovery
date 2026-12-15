@@ -10,7 +10,7 @@ if (!is.na(config_file)) {
   source(config_file)
 } else {
   GITHUB_CONFIG <- list(
-    owner  = "chalab2022",
+    owner  = "Chalab2022",
     repo   = "MafADiscovery",
     branch = "main",
     pages_url = "https://chalab2022.github.io/MafADiscovery",
