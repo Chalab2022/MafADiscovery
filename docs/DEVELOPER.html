@@ -255,7 +255,7 @@
           <li><a href="user_guide.html">User Guide</a></li>
           <li><a href="./">Documentation Hub</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="https://github.com/byandell/MafADiscovery" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://github.com/chalab2022/MafADiscovery" target="_blank" rel="noopener">GitHub ↗</a></li>
         </ul>
       </nav>
     </div>
@@ -547,7 +547,7 @@ httpuv::runStaticServer(&quot;site&quot;, port = 8888)
 <h2>Repository Ownership &amp; Configuration (<code>config.R</code>)</h2>
 <p>The repository ownership, GitHub repository name, and deployment URLs are centralized in <a href="config.R"><code>config.R</code></a>:</p>
 <pre><code class="language-r">GITHUB_CONFIG &lt;- list(
-  owner  = &quot;byandell&quot;,          # GitHub user or organization
+  owner  = &quot;chalab2022&quot;,          # GitHub user or organization
   repo   = &quot;MafADiscovery&quot;,     # Repository name
   branch = &quot;main&quot;               # Default production branch
 )
@@ -555,7 +555,7 @@ httpuv::runStaticServer(&quot;site&quot;, port = 8888)
 <h3>Transferring Repository to a New Owner</h3>
 <p>When transferring this repository to a new user or organization:</p>
 <ol>
-<li>Open <a href="config.R"><code>config.R</code></a> and change <code>owner = &quot;byandell&quot;</code> to the new GitHub user or organization name.</li>
+<li>Open <a href="config.R"><code>config.R</code></a> and change <code>owner = &quot;chalab2022&quot;</code> to the new GitHub user or organization name.</li>
 <li>Run <code>Rscript render_docs.R</code>:
 <ul>
 <li>Automatically invokes <code>sync_markdown_links()</code> to scan <code>README.md</code>, <code>DEVELOPER.md</code>, and all guides in <code>guides/</code>, updating absolute GitHub (<code>https://github.com/&lt;owner&gt;/...</code>) and GitHub Pages (<code>https://&lt;owner&gt;.github.io/...</code>) links so that links remain viable for users reading raw Markdown source files on GitHub.</li>
@@ -564,6 +564,7 @@ httpuv::runStaticServer(&quot;site&quot;, port = 8888)
 </li>
 <li>The Shiny app in <code>SHINY_APP/app.R</code> reads <code>config.R</code> and dynamically computes URLs via client-side JavaScript (<code>resolveDocsUrl()</code>) at runtime, adapting to the live hosting environment without requiring hardcoded updates.</li>
 </ol>
+<p>For the general architectural pattern, dual-link strategy, and migration checklist, see the <a href="https://byandell.github.io/DocumentTools/github/move/">Document Tools: Move or Rename a GitHub Repo</a>.</p>
 <hr />
 <h2>Coding Guidelines &amp; Safety Rules</h2>
 <ul>

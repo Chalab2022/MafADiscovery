@@ -33,10 +33,10 @@ if (!is.na(config_file)) {
 }
 if (!exists("GITHUB_CONFIG", inherits = FALSE)) {
   GITHUB_CONFIG <- list(
-    owner = "byandell",
+    owner = "chalab2022",
     repo  = "MafADiscovery",
-    pages_url = "https://byandell.github.io/MafADiscovery",
-    docs_url  = "https://byandell.github.io/MafADiscovery/docs"
+    pages_url = "https://chalab2022.github.io/MafADiscovery",
+    docs_url  = "https://chalab2022.github.io/MafADiscovery/docs"
   )
 }
 
