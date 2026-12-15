@@ -39,7 +39,7 @@
 * Change browser tab title from "Shiny App" to "MafA Discovery".
 * Move controls from side panel next to plot
 * Add plot-specific option(s) to hide legend
-* Modify "Dev Guide" button on app to go to "<https://byandell.github.io/MafADiscovery/docs>", which would have `docs/index.html` that renders `developer_guide.md`
+* Modify "Dev Guide" button on app to go to "<https://chalab2022.github.io/MafADiscovery/docs>", which would have `docs/index.html` that renders `developer_guide.md`
 * Switching to "View Mode: Genome-Wide" should reset everthing.
 * Add `guides/about.md` and link from `docs/index.html`.
 
@@ -111,4 +111,4 @@ flowchart TD
 * **Step 22: Documentation Architecture Refactoring**: Consolidated guides into `user_guide.md`, `DEVELOPER.md`, `about.md`, and `developer_guide.md` (Documentation Hub).
 * **Step 23: Trailing Slash URL Resolution & Clean Modals**: Standardized trailing slash resolution (`docs/`) to fix relative path resolution during local and hosted sessions.
 * **Step 24: Guide Reorganization & Documentation Header Simplification**: Replaced separate modal triggers with a single `📖 Guide ↗` external link to `docs/user_guide.html`. Removed header dropdown in favor of clean 4-button navigation: **User Guide**, **Documentation Hub**, **About**, **GitHub ↗**.
-* **Step 25: Centralized Repository Ownership Architecture (`config.R`)**: Centralized repository metadata in `config.R` (`GITHUB_CONFIG$owner`), automated Markdown link synchronization via `sync_markdown_links()` to maintain live links for GitHub source viewers, and integrated dynamic relativization in `render_docs.R` (see [Repository Transfer Guide](https://byandell.github.io/DocumentTools/prompts/move_repo.html)).
+* **Step 25: Centralized Repository Ownership Architecture (`config.R`)**: Centralized repository metadata in `config.R` (`GITHUB_CONFIG$owner`), automated Markdown link synchronization via `sync_markdown_links()` to maintain live links for GitHub source viewers, and integrated dynamic relativization in `render_docs.R` (see [Document Tools: Move or Rename a GitHub Repo](https://byandell.github.io/DocumentTools/prompts/move_repo)).
