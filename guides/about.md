@@ -76,4 +76,4 @@ This investigation is a joint collaboration between:
 
 * **Production Application**: Built with R Shiny, `data.table`, `ggplot2`, and `plotly`.
 * **Serverless WebAssembly (WASM)**: Deployed serverlessly via [Shinylive for R (webR)](https://github.com/posit-dev/shinylive-r) on GitHub Pages, requiring zero server maintenance.
-* **Open Source Repository**: Source code and documentation are available on GitHub at [byandell/MafADiscovery](https://github.com/byandell/MafADiscovery).
+* **Open Source Repository**: Source code and documentation are available on GitHub at [chalab2022/MafADiscovery](https://github.com/chalab2022/MafADiscovery).
